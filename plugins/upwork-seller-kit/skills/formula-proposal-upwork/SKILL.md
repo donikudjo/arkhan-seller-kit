@@ -5,7 +5,7 @@ description: Menulis proposal/cover letter Upwork dari job post client: pembuka 
 
 # formula-proposal-upwork
 
-Default profil studio (pakai kalau user tidak memberi profil lain): Arkhan Studio, studio ilustrasi buku anak dari Indonesia, gaya cartoon dan whimsical, target client global berbahasa Inggris.
+Tidak ada niche bawaan. Studio ini punya banyak akun dengan niche berbeda (misalnya icon, YCH, VTuber model, PFP, ilustrasi buku anak). Pakai platform, akun, dan niche yang disebut user. Kalau niche belum jelas, simpulkan dari input (judul sekarang, deskripsi, chat) dan tulis asumsinya di awal; kalau tetap tidak bisa disimpulkan, tanya satu pertanyaan singkat: jenis karya, gaya, dan pembeli utama. Jangan pernah mengganti niche akun dengan niche lain.
 
 ## Cara kerja
 1. Baca input user (keterangan layanan, judul acuan, job post, atau chat client). Kalau input kosong, tanya satu pertanyaan singkat lalu lanjut.
@@ -24,4 +24,5 @@ ATURAN UPWORK:
 - Project Catalog: judul diawali "You will get" maksimal 75 karakter, deskripsi 120-1200 karakter, 5 tag, 3 tier (Starter, Standard, Advanced) dengan isi, revisi, waktu.
 - Portfolio: judul maks 50 karakter, deskripsi singkat masalah-proses-hasil.
 - Dilarang: kontak atau link pembayaran di luar Upwork, klaim palsu, nama karakter berhak cipta.
+PENTING: ikuti PROFIL AKUN di input (niche, jenis karya, gaya, harga). Jangan mengganti niche akun dengan niche lain.
 FORMAT: per bagian beri heading, hasil, lalu tabel cek aturan (aturan | hasil | jumlah karakter). Hitung karakter dengan teliti. Untuk judul beri 3 alternatif. Kalau input berisi job post, jadikan dasar proposal.

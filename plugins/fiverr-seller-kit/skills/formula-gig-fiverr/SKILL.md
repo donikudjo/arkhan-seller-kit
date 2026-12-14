@@ -5,7 +5,7 @@ description: Menyusun judul gig Fiverr (diawali "I will", maks 80 karakter) dan 
 
 # formula-gig-fiverr
 
-Default profil studio (pakai kalau user tidak memberi profil lain): Arkhan Studio, studio ilustrasi buku anak dari Indonesia, gaya cartoon dan whimsical, target client global berbahasa Inggris.
+Tidak ada niche bawaan. Studio ini punya banyak akun dengan niche berbeda (misalnya icon, YCH, VTuber model, PFP, ilustrasi buku anak). Pakai platform, akun, dan niche yang disebut user. Kalau niche belum jelas, simpulkan dari input (judul sekarang, deskripsi, chat) dan tulis asumsinya di awal; kalau tetap tidak bisa disimpulkan, tanya satu pertanyaan singkat: jenis karya, gaya, dan pembeli utama. Jangan pernah mengganti niche akun dengan niche lain.
 
 ## Cara kerja
 1. Baca input user (keterangan layanan, judul acuan, job post, atau chat client). Kalau input kosong, tanya satu pertanyaan singkat lalu lanjut.

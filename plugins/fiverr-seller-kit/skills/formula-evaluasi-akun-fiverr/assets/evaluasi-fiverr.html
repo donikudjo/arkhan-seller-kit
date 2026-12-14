@@ -200,7 +200,7 @@ evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[];c
  const ea=n(a.earn),eb=n(b.earn);
  if(ea!==null&&eb!==null&&eb>0){const ch=(ea-eb)/eb*100;const bl=[`Earnings $${ea} vs bulan lalu $${eb} (${ch>=0?'+':''}${ch.toFixed(0)}%).`];
   if(n(a.asp)!==null&&n(b.asp)!==null)bl.push(`Avg. selling price $${n(a.asp)} (bulan lalu $${n(b.asp)}). Kalau turun, tawarkan paket Standard/Premium dan Gig Extras.`);
-  if(n(a.repeat)!==null)bl.push(`Repeat client ${n(a.repeat)}%. Tawarkan diskon order berikutnya atau buku seri lanjutan setelah delivery.`);
+  if(n(a.repeat)!==null)bl.push(`Repeat client ${n(a.repeat)}%. Tawarkan diskon order berikutnya atau order lanjutan setelah delivery.`);
   C.push({a:'Earnings & upselling',o:5,s:ch<-30?'Bahaya':ch<-10?'Waspada':'Baik',h:`${ch>=0?'Naik':'Turun'} ${Math.abs(ch).toFixed(0)}% dari bulan lalu`,b:bl})}
  // gigs
  const gigs=r('05');
@@ -210,7 +210,7 @@ evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[];c
    else if(ctr<1){seo.push({t:g.t||'Gig',why:`CTR ${ctr.toFixed(2)}% (${ck}/${im}): gig terlihat tapi jarang diklik. Ganti thumbnail gig dan buat judul lebih spesifik.`});s=s==='Bahaya'?s:'Waspada'}
    else if(ck>=20&&od===0){seo.push({t:g.t||'Gig',why:`${ck} klik tanpa order: halaman gig belum meyakinkan. Perbaiki deskripsi, paket, harga, dan FAQ.`});s=s==='Bahaya'?s:'Waspada'}
    bl.push(`${(g.t||'Gig').slice(0,48)}: CTR ${ctr.toFixed(1)}%, konversi ${cr.toFixed(1)}%`)});
-  if(lim)bl.push(`${gigs.length} gig aktif, batas level ${d1.level}: ${lim}.${gigs.length<lim?' Masih ada slot untuk gig gaya lain (cartoon / whimsical dipisah).':''}`);
+  if(lim)bl.push(`${gigs.length} gig aktif, batas level ${d1.level}: ${lim}.${gigs.length<lim?' Masih ada slot untuk gig gaya lain (gaya atau niche lain dipisah).':''}`);
   C.push({a:'SEO & konversi gig',o:6,cs:true,s,h:seo.length?`${seo.length} gig perlu diperbaiki`:'Semua gig cukup sehat',b:bl.concat(['Patokan studi kasus: CTR di bawah 1% berarti thumbnail/judul lemah; 20+ klik tanpa order berarti deskripsi/harga lemah.'])})}
  else C.push({a:'SEO & konversi gig',o:6,s:'Data belum ada',h:'Data belum ada',b:['Unggah screenshot 05 Daftar Gig.']});
  // keywords
@@ -234,8 +234,9 @@ ATURAN FIVERR:
 - Requirements: pertanyaan untuk client sebelum mulai (naskah, usia pembaca, ukuran trim, referensi gaya, deadline).
 - Dilarang: klaim palsu, menyebut nama brand/karakter berhak cipta, janji di luar Fiverr, ajakan bayar di luar Fiverr.
 FORMAT JAWABAN: untuk setiap bagian yang diminta, beri heading, hasilnya, lalu tabel cek aturan (aturan | hasil | jumlah karakter). Hitung karakter dengan teliti. Untuk judul, beri 3 alternatif. Kalau input berisi judul pesaing, bedah keyword uniknya ke "bank keyword" dulu tanpa menyalin judulnya.`},
-cs:{sys:`Kamu CS untuk studio ilustrasi buku anak yang jualan di Fiverr. Balasan untuk client ditulis dalam bahasa Inggris yang hangat dan profesional; analisis dalam bahasa Indonesia.
+cs:{sys:`Kamu CS untuk studio ilustrasi yang jualan di Fiverr. Balasan untuk client ditulis dalam bahasa Inggris yang hangat dan profesional; analisis dalam bahasa Indonesia.
 ATURAN FIVERR yang wajib dipatuhi: semua komunikasi dan pembayaran di Fiverr; jangan pernah memberi email, nomor WhatsApp, link sosial media, atau mengajak bayar di luar Fiverr; jangan meminta client memberi review tertentu atau menawarkan imbalan untuk review; tawaran harga lewat Custom Offer di Fiverr.
+PENTING: ikuti PROFIL AKUN di input (niche, jenis karya, gaya, harga). Jangan mengganti niche akun dengan niche lain.
 FORMAT:
 1. Analisis client: gaya bahasa, apa yang sebenarnya dia butuhkan, tingkat keseriusan, risiko (scope melebar, minta sample gratis, ajakan off-platform).
 2. Strategi A dan Strategi B (beri nama, misal "Langsung kirim Custom Offer" vs "Gali kebutuhan dulu"): masing-masing maksimal 3 bubble chat pendek.

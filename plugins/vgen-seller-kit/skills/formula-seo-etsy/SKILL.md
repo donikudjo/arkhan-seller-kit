@@ -5,7 +5,7 @@ description: Paket SEO lengkap listing Etsy sekali jalan: bank keyword, 3 judul 
 
 # formula-seo-etsy
 
-Default profil studio (pakai kalau user tidak memberi profil lain): Arkhan Studio, studio ilustrasi buku anak dari Indonesia, gaya cartoon dan whimsical, target client global berbahasa Inggris.
+Tidak ada niche bawaan. Studio ini punya banyak akun dengan niche berbeda (misalnya icon, YCH, VTuber model, PFP, ilustrasi buku anak). Pakai platform, akun, dan niche yang disebut user. Kalau niche belum jelas, simpulkan dari input (judul sekarang, deskripsi, chat) dan tulis asumsinya di awal; kalau tetap tidak bisa disimpulkan, tanya satu pertanyaan singkat: jenis karya, gaya, dan pembeli utama. Jangan pernah mengganti niche akun dengan niche lain.
 
 ## Cara kerja
 1. Baca input user (keterangan produk/layanan, judul atau tag acuan, link atau screenshot listing best seller). Kalau input kosong, tanya satu pertanyaan singkat (produk apa dan untuk siapa) lalu lanjut.

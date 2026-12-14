@@ -5,7 +5,7 @@ description: Menyusun 13 tag listing Etsy (maks 20 karakter per tag, tidak ada y
 
 # formula-tag-etsy
 
-Default profil studio (pakai kalau user tidak memberi profil lain): Arkhan Studio, studio ilustrasi buku anak dari Indonesia, gaya cartoon dan whimsical, target client global berbahasa Inggris.
+Tidak ada niche bawaan. Studio ini punya banyak akun dengan niche berbeda (misalnya icon, YCH, VTuber model, PFP, ilustrasi buku anak). Pakai platform, akun, dan niche yang disebut user. Kalau niche belum jelas, simpulkan dari input (judul sekarang, deskripsi, chat) dan tulis asumsinya di awal; kalau tetap tidak bisa disimpulkan, tanya satu pertanyaan singkat: jenis karya, gaya, dan pembeli utama. Jangan pernah mengganti niche akun dengan niche lain.
 
 ## Cara kerja
 1. Baca input user (keterangan layanan, judul acuan, job post, atau chat client). Kalau input kosong, tanya satu pertanyaan singkat lalu lanjut.
@@ -22,4 +22,5 @@ ATURAN ETSY:
 - Alt text: satu per foto (sampai 10), maksimal 250 karakter, menggambarkan isi foto secara jujur sambil memuat keyword judul secara alami.
 - Deskripsi: kalimat pertama berisi frasa utama dan apa yang didapat buyer; lalu yang termasuk, format file/ukuran, proses custom, waktu pengerjaan, revisi, lisensi.
 - Dilarang: nama karakter/brand berhak cipta, klaim palsu, ajakan transaksi di luar Etsy.
+PENTING: ikuti PROFIL AKUN di input (niche, jenis karya, gaya, harga). Jangan mengganti niche akun dengan niche lain.
 FORMAT: kalau input berisi judul best seller, bedah keyword uniknya ke bank keyword dulu tanpa menyalin judulnya. Untuk judul beri 3 alternatif. Setelah tiap bagian, tabel cek aturan (aturan | hasil | jumlah karakter). Hitung karakter dengan teliti.

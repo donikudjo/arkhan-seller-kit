@@ -176,14 +176,14 @@ evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[],s
  if(j!==null){C.push({a:'Job Success Score',o:2,s:j<80?'Bahaya':j<90?'Waspada':'Baik',h:`JSS ${j}%${p.badge&&p.badge!=='Tidak ada'?', badge '+p.badge:''}`,b:[j>=90?'Di atas 90%: memenuhi syarat JSS untuk Top Rated.':'Top Rated butuh JSS minimal 90%.','Untuk menaikkan: selesaikan kontrak kecil dengan baik, minta client menutup kontrak dengan feedback setelah puas, hindari kontrak menggantung lama tanpa aktivitas.','Badge hilang kalau menerima/mengarahkan pembayaran di luar Upwork atau sering berkomunikasi di luar Upwork sebelum kontrak.']})}
  else if(p.badge==='Rising Talent')C.push({a:'Job Success Score',o:2,s:'Baik',h:'Rising Talent, belum ada JSS',b:['JSS biasanya muncul setelah beberapa kontrak selesai. Jaga setiap kontrak awal.']});
  else C.push({a:'Job Success Score',o:2,s:'Data belum ada',h:'Data belum ada',b:['Unggah screenshot 01 Profil.']});
- const cp=n(p.comp);if(cp!==null)C.push({a:'Kelengkapan profil',o:5,s:cp<100?'Waspada':'Baik',h:`Profil ${cp}% lengkap`,b:[cp<100?'Lengkapi semua bagian: foto, judul, overview, portfolio, skill, rate.':'Profil lengkap.','Isi portfolio dengan 6-10 halaman buku terbaik, pisahkan cartoon dan whimsical.']});
+ const cp=n(p.comp);if(cp!==null)C.push({a:'Kelengkapan profil',o:5,s:cp<100?'Waspada':'Baik',h:`Profil ${cp}% lengkap`,b:[cp<100?'Lengkapi semua bagian: foto, judul, overview, portfolio, skill, rate.':'Profil lengkap.','Isi portfolio dengan 6-10 karya terbaik sesuai niche akun.']});
  const sent=n(pr.sent),vw=n(pr.viewed),iv=n(pr.interv),hd=n(pr.hired);
  if(sent){const vr=vw!==null?vw/sent*100:null,hr=hd!==null?hd/sent*100:null;let s='Baik';const bl=[];
   if(vr!==null){bl.push(`View rate ${vr.toFixed(0)}% (${vw}/${sent}).`);if(vr<10)s='Bahaya';else if(vr<25)s='Waspada'}
   if(iv!==null)bl.push(`Dibalas/interview ${(iv/sent*100).toFixed(0)}%.`);
   if(hr!==null){bl.push(`Hire rate ${hr.toFixed(1)}% (${hd}/${sent}).`);if(hr<3&&s==='Baik')s='Waspada'}
   const sp=n(c.spent);if(sp&&hd)bl.push(`Biaya Connects per client: ${(sp/hd).toFixed(0)} Connects ≈ $${(sp*0.15/hd).toFixed(2)}.`);else if(sp&&!hd)bl.push(`${sp} Connects (≈ $${(sp*0.15).toFixed(2)}) terpakai tanpa hire.`);
-  bl.push(vr!==null&&vr<25?'Proposal jarang dibuka: kirim lebih cepat (dalam 1 jam setelah job muncul), pilih job dengan budget dan riwayat client jelas, dan perkuat 2 kalimat pertama.':'Lanjutkan, fokus ke job yang cocok dengan buku anak.');
+  bl.push(vr!==null&&vr<25?'Proposal jarang dibuka: kirim lebih cepat (dalam 1 jam setelah job muncul), pilih job dengan budget dan riwayat client jelas, dan perkuat 2 kalimat pertama.':'Lanjutkan, fokus ke job yang cocok dengan niche akun.');
   if(vr!==null&&vr<25)seo.push({t:'Pembuka proposal',why:`View rate ${vr.toFixed(0)}%. Buat ulang 2 kalimat pertama proposal agar langsung menyebut kebutuhan client.`});
   C.push({a:'Proposal & Connects',o:3,cs:true,s,h:vr!==null?`View rate ${vr.toFixed(0)}%, hire ${hr!==null?hr.toFixed(1):'-'}%`:`${sent} proposal`,b:bl.concat(['Patokan studi kasus: view rate di bawah 25% waspada, di bawah 10% bahaya; hire rate di bawah 3% waspada.'])})}
  else C.push({a:'Proposal & Connects',o:3,s:'Data belum ada',h:'Data belum ada',b:['Unggah screenshot 02 Statistik proposal.']});
@@ -195,7 +195,7 @@ evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[],s
  const pc=r('05');pc.forEach(g=>{const im=n(g.imp)||0,ck=n(g.clk)||0,od=n(g.ord)||0;if(im<50)seo.push({t:g.t||'Project',why:`Impressions ${im}: hampir tidak muncul. Ganti judul (awali kebutuhan client) dan 5 tag.`});else if(ck>=15&&!od)seo.push({t:g.t||'Project',why:`${ck} views tanpa order: perbaiki deskripsi, tier harga, dan gambar pertama.`})});
  if(pc.length)C.push({a:'Project Catalog',o:7,cs:true,s:seo.filter(s=>s.t!=='Pembuka proposal').length?'Waspada':'Baik',h:`${pc.length} project dicek`,b:pc.map(g=>`${(g.t||'').slice(0,45)}: ${n(g.imp)||0} impressions, ${n(g.clk)||0} views, ${n(g.ord)||0} order.`)});
  if(seo.length){cal.push({d:x.addDays(0),t:'Perbaiki satu item teratas di Perbaikan SEO.'});cal.push({d:x.addDays(7),t:'Cek view rate proposal dan impressions project yang diperbaiki.'})}
- cal.push({d:x.addDays(1),t:'Kirim 3-5 proposal ke job buku anak yang baru muncul, dalam 1 jam setelah dipost.'});
+ cal.push({d:x.addDays(1),t:'Kirim 3-5 proposal ke job yang cocok dengan niche akun dan baru muncul, dalam 1 jam setelah dipost.'});
  cal.push({d:x.addDays(14),t:'Isi ulang screenshot dan jalankan evaluasi lagi.'});
  return {note:'Urutan: kontrak berjalan dan JSS dulu, lalu efektivitas proposal dan Connects, earnings, baru SEO profil dan Project Catalog.',cards:C,seo,cal}},
 seo:{opts:['Judul profil','Overview profil','Skill','Proposal','Project Catalog','Portfolio'],sys:`Kamu konsultan profil Upwork untuk studio ilustrasi. Hasil dalam bahasa Inggris, penjelasan singkat dalam bahasa Indonesia.
@@ -207,8 +207,9 @@ ATURAN UPWORK:
 - Project Catalog: judul diawali "You will get" maksimal 75 karakter, deskripsi 120-1200 karakter, 5 tag, 3 tier (Starter, Standard, Advanced) dengan isi, revisi, waktu.
 - Portfolio: judul maks 50 karakter, deskripsi singkat masalah-proses-hasil.
 - Dilarang: kontak atau link pembayaran di luar Upwork, klaim palsu, nama karakter berhak cipta.
+PENTING: ikuti PROFIL AKUN di input (niche, jenis karya, gaya, harga). Jangan mengganti niche akun dengan niche lain.
 FORMAT: per bagian beri heading, hasil, lalu tabel cek aturan (aturan | hasil | jumlah karakter). Hitung karakter dengan teliti. Untuk judul beri 3 alternatif. Kalau input berisi job post, jadikan dasar proposal.`},
-cs:{sys:`Kamu CS untuk studio ilustrasi buku anak di Upwork. Balasan untuk client dalam bahasa Inggris yang hangat dan profesional; analisis dalam bahasa Indonesia.
+cs:{sys:`Kamu CS untuk studio ilustrasi di Upwork. Balasan untuk client dalam bahasa Inggris yang hangat dan profesional; analisis dalam bahasa Indonesia.
 ATURAN UPWORK: semua komunikasi sebelum kontrak dan semua pembayaran lewat Upwork; jangan memberi email, WhatsApp, atau link pembayaran luar; jangan mulai kerja tanpa kontrak atau milestone yang sudah didanai (funded); jangan meminta review tertentu.
 FORMAT:
 1. Analisis client: gaya bahasa, kebutuhan sebenarnya, budget, risiko (sample gratis, scope melebar, ajakan keluar Upwork, milestone belum funded).
