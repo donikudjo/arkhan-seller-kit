@@ -1,7 +1,7 @@
 {
   "name": "vgen-seller-kit",
-  "version": "1.1.0",
-  "description": "Kumpulan skill Claude untuk seller VGen studio ilustrasi, lengkap dengan halaman Evaluasi akun VGen.",
+  "version": "1.2.0",
+  "description": "Skill Claude untuk seller VGen dan Etsy studio ilustrasi (skill Etsy juga ada di etsy-seller-kit).",
   "author": {
     "name": "Arkhan Studio"
   }
