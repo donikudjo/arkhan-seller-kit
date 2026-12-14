@@ -1,6 +1,6 @@
 # Arkhan Seller Kit
 
-Tiga plugin Claude untuk Arkhan Studio: `fiverr-seller-kit`, `upwork-seller-kit`, `vgen-seller-kit`.
+Empat plugin Claude untuk Arkhan Studio: `fiverr-seller-kit`, `upwork-seller-kit`, `vgen-seller-kit`, `etsy-seller-kit`.
 
 ## Pasang di aplikasi Claude desktop
 1. Customize > Plugins > Add marketplace, isi alamat repo GitHub ini (misalnya `donikudjo/arkhan-seller-kit`).
@@ -13,4 +13,5 @@ Tiga plugin Claude untuk Arkhan Studio: `fiverr-seller-kit`, `upwork-seller-kit`
 /plugin install fiverr-seller-kit@arkhan-seller-kit
 /plugin install upwork-seller-kit@arkhan-seller-kit
 /plugin install vgen-seller-kit@arkhan-seller-kit
+/plugin install etsy-seller-kit@arkhan-seller-kit
 ```
