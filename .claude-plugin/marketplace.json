@@ -4,33 +4,33 @@
     "name": "Arkhan Studio"
   },
   "metadata": {
-    "description": "Seller kit Fiverr, Upwork, dan VGen untuk studio ilustrasi",
-    "version": "1.2.0"
+    "description": "Seller kit Fiverr, Upwork, VGen, dan Etsy untuk studio ilustrasi",
+    "version": "1.3.0"
   },
   "plugins": [
     {
       "name": "fiverr-seller-kit",
       "source": "./plugins/fiverr-seller-kit",
       "description": "Fiverr Seller Kit: skill SEO, CS, dan halaman Evaluasi akun Fiverr.",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "name": "upwork-seller-kit",
       "source": "./plugins/upwork-seller-kit",
       "description": "Upwork Seller Kit: skill SEO, CS, dan halaman Evaluasi akun Upwork.",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "name": "etsy-seller-kit",
       "source": "./plugins/etsy-seller-kit",
       "description": "Etsy Seller Kit: skill SEO, CS, dan halaman Evaluasi akun Etsy.",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "name": "vgen-seller-kit",
       "source": "./plugins/vgen-seller-kit",
       "description": "VGen Seller Kit: skill SEO, CS, dan halaman Evaluasi akun VGen.",
-      "version": "1.2.0"
+      "version": "1.3.0"
     }
   ]
 }
