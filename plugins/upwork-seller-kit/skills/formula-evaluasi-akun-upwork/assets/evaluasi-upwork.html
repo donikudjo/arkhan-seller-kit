@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluasi akun Upwork</title>
+<meta name="claude:search" content="Halaman evaluasi akun Upwork untuk studio ilustrasi: unggah screenshot dashboard, Claude membaca angkanya, lalu laporan per area dengan status baik, waspada, bahaya. Ada tab SEO untuk menulis judul dan deskripsi, tab CSing untuk membalas chat client, riwayat, dan metode. Mirip seller toolkit atau account health checker.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--acc:#108a00;--acc2:#3aa62c;--onacc:#ffffff;--bg:light-dark(#fbfaf7,#14161a);--card:light-dark(#ffffff,#1d2026);--ink:light-dark(#1d1f24,#eceef2);--mute:light-dark(#5d626c,#a3a8b2);--line:light-dark(#e6e3dc,#2e323a);--soft:light-dark(#e8f4e5,#22262d);--ok:light-dark(#e3f5e8,#183324);--okk:light-dark(#1d6b38,#8fdcaa);--wr:light-dark(#fff3d1,#3a3015);--wrk:light-dark(#8a5a00,#f2cf78);--bd:light-dark(#fde2e1,#3d1d1d);--bdk:light-dark(#a3221c,#f5a09b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+input,textarea,select{font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 11px;width:100%}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{min-height:44px;border:0;border-radius:12px;padding:10px 18px;background:var(--acc);color:var(--onacc);font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.pill{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:2px 10px;background:var(--soft)}
+.ok{background:var(--ok);color:var(--okk)}.wr{background:var(--wr);color:var(--wrk)}.bd{background:var(--bd);color:var(--bdk)}
+.mute{color:var(--mute)}.small{font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:auto}
+.logo{width:36px;height:36px;border-radius:10px;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font-weight:700}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:10px 10px;color:var(--mute);text-decoration:none;font-weight:500;white-space:nowrap;border-bottom:2px solid transparent}
+nav a[aria-current]{color:var(--ink);border-color:var(--ink)}
+</style>
+<header><div class="wrap"><div class="brand"><span class="logo">U</span><span>Upwork Seller Kit</span></div>
+<nav id="nav"><a href="#review">Review akun</a><a href="#laporan">Laporan</a><a href="#seo">SEO</a><a href="#csing">CSing</a><a href="#riwayat">Riwayat</a><a href="#metode">Metode</a></nav></div></header>
+
+<style>
+.hero{background:var(--acc);color:var(--onacc);border-radius:24px;padding:30px 28px;margin:22px 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:40px;width:360px;height:360px;border-radius:50%;background:var(--acc2);opacity:.55}
+.hero>*{position:relative;z-index:1;max-width:640px}
+.hero h1{font-size:clamp(32px,6vw,50px);margin:6px 0 10px}
+.hero .bar{height:8px;border-radius:9px;background:color-mix(in srgb,var(--onacc) 22%,transparent);margin-top:6px;max-width:420px}
+.hero .bar i{display:block;height:100%;border-radius:9px;background:var(--onacc);width:0}
+.view{display:none;padding-bottom:60px}.view.on{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{font-size:18px;margin:4px 0 2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.drop{margin-top:12px;border:2px dashed var(--line);border-radius:14px;padding:18px;text-align:center;cursor:pointer;min-height:44px}
+.drop.over{border-color:var(--acc)}
+.read{margin-top:12px;background:var(--ok);border-radius:14px;padding:12px}
+.read b{color:var(--okk)}
+.fl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:6px 10px;align-items:center;margin-top:8px;font-size:14px}
+.rows{overflow-x:auto;margin-top:8px}
+.rows table{border-collapse:collapse;font-size:13px;width:100%}
+.rows td,.rows th{padding:4px;text-align:left;border-bottom:1px solid var(--line)}
+.rows input{padding:5px 6px;font-size:14px;min-width:70px}
+.sec{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px;margin:30px 0 12px}
+.sec h2{font-size:24px}
+.status{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+</style>
+<main class="wrap">
+<section class="view" id="v-review">
+<div class="hero"><div class="small">Upwork Seller Kit</div><h1>Evaluasi akun Upwork</h1><p>Unggah screenshot dan isi beberapa data. Ambil semua screenshot di waktu yang sama, dengan rentang tanggal yang sama.</p>
+<div class="small" style="display:flex;justify-content:space-between;max-width:420px"><span>Progres data wajib</span><b id="prog">0</b></div><div class="bar"><i id="progbar"></i></div></div>
+<div class="sec"><h2>1. Screenshot</h2><span class="mute small">Klik kotak atau seret gambar ke dalamnya. Claude membaca angkanya, lalu cek dan perbaiki kalau ada yang salah.</span></div>
+<div class="grid" id="shots"></div>
+<div class="sec"><h2>2. Isi manual</h2><span class="mute small">Data yang lebih aman disalin dengan tangan.</span></div>
+<div class="grid" id="manual"></div>
+<div class="card status"><div><b>Status data</b><div id="missing" class="mute small"></div></div><button class="btn" id="go">Mulai evaluasi</button></div>
+<p class="mute small" id="savenote"></p>
+</section>
+
+<style>
+.sum{background:var(--acc);color:var(--onacc);border-radius:24px;padding:28px;margin:22px 0;position:relative;overflow:hidden}
+.sum::after{content:"";position:absolute;right:-80px;top:30px;width:320px;height:320px;border-radius:50%;background:var(--acc2);opacity:.55}
+.sum>*{position:relative;z-index:1;max-width:680px}
+.sum h1{font-size:clamp(32px,6vw,48px);margin:6px 0}
+.area ul{padding-left:18px;margin:8px 0 0;font-size:14px}
+.area .hl{font-weight:600;font-size:17px;margin-top:8px}
+.case{font-size:12px;color:var(--bdk);margin-top:8px}
+.cal{display:grid;gap:8px}
+.cal div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+</style>
+<section class="view" id="v-laporan">
+<div class="sum" id="sum"></div>
+<div class="sec"><h2>Hasil per area</h2><span class="mute small">Urut sesuai prioritas perbaikan.</span></div>
+<div class="grid" id="areas"></div>
+<div class="sec"><h2>Perbaikan SEO</h2></div>
+<div id="seofix"></div>
+<div class="sec"><h2>Kalender aksi</h2></div>
+<div class="cal" id="cal"></div>
+</section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:22px}
+.out{white-space:pre-wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;min-height:120px;font-size:15px}
+.checks{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.checks label{display:flex;gap:6px;align-items:center;background:var(--soft);border-radius:99px;padding:6px 12px;min-height:40px;cursor:pointer}
+.checks input{width:auto}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+</style>
+<section class="view" id="v-seo">
+<div class="sec"><h2>SEO Upwork</h2><span class="mute small">Judul profil, overview, skill, proposal, Project Catalog.</span></div>
+<div class="two">
+<div class="card">
+<label for="prof"><b>Profil studio</b> <span class="mute small">(tersimpan, dipakai di semua jawaban)</span></label>
+<textarea id="prof" rows="4"></textarea>
+<label for="seoin" style="display:block;margin-top:12px"><b>Tentang layanan / judul acuan / judul pesaing terlaris</b></label>
+<textarea id="seoin" rows="6" placeholder="Contoh: ilustrasi buku anak gaya whimsical, 24 halaman, untuk penulis self-publish"></textarea>
+<div class="checks" id="seoopt"></div>
+<button class="btn" id="seorun">Jalankan</button>
+</div>
+<div><div class="out" id="seoout">Hasil muncul di sini.</div>
+<div class="row"><input id="seorev" placeholder="Minta revisi, misalnya: judul lebih pendek"><button class="btn ghost" id="seosend">Kirim</button><button class="btn ghost" id="seocopy">Salin</button></div></div>
+</div>
+</section>
+
+<section class="view" id="v-csing">
+<div class="sec"><h2>CSing Upwork</h2><span class="mute small">Balasan chat client: 2 strategi, maksimal 3 bubble, cabang jika-maka.</span></div>
+<div class="two">
+<div class="card">
+<label for="csin"><b>Chat client</b></label>
+<textarea id="csin" rows="9" placeholder="Tempel percakapan dari inbox Upwork, termasuk balasanmu sebelumnya"></textarea>
+<label for="csinfo" style="display:block;margin-top:12px"><b>Info tambahan</b></label>
+<textarea id="csinfo" rows="3" placeholder="Harga, waktu pengerjaan, status order"></textarea>
+<div class="row"><button class="btn" id="csrun">Jalankan</button></div>
+</div>
+<div><div class="out" id="csout">Hasil muncul di sini. Data yang belum diketahui ditandai [[ISI: ...]].</div>
+<div class="row"><input id="csrev" placeholder="Minta revisi"><button class="btn ghost" id="cssend">Kirim</button><button class="btn ghost" id="cscopy">Salin</button></div></div>
+</div>
+</section>
+
+<section class="view" id="v-riwayat">
+<div class="sec"><h2>Riwayat evaluasi</h2><span class="mute small">Setiap kali Mulai evaluasi diklik, ringkasannya tersimpan di sini.</span></div>
+<div class="grid" id="hist"></div>
+</section>
+
+<style>.met{max-width:760px}.met h3{margin:26px 0 8px;font-size:20px}.met li{margin:4px 0}</style>
+<section class="view" id="v-metode"><div class="met"><h2 style="font-size:30px;margin:26px 0 6px">Metode evaluasi Upwork</h2><p class="mute">Kartu bertanda "studi kasus" memakai patokan dari pengalaman, bukan aturan resmi Upwork.</p><h3>Prinsip</h3><ul><li>Di Upwork, client memilih freelancer dari proposal dan profil. Kontrak berjalan dan Job Success Score dicek dulu, lalu efektivitas proposal (berapa yang dibuka dan berujung hire), baru SEO profil.</li></ul><h3>7 langkah evaluasi</h3><ul><li>1. Kontrak aktif dan deadline milestone. (04)</li><li>2. Job Success Score dan badge. (01)</li><li>3. Proposal: view rate dan hire rate. (02)</li><li>4. Connects: saldo dan biaya per client. (06)</li><li>5. Earnings dan dana dalam proses. (03)</li><li>6. Kelengkapan profil dan portfolio. (01)</li><li>7. Project Catalog: impressions, views, order. (05)</li></ul><h3>Aturan penting</h3><ul><li>Top Rated butuh JSS minimal 90% dan riwayat kerja konsisten.</li><li>JSS dihitung ulang setiap hari dari kontrak 6, 12, dan 24 bulan terakhir.</li><li>Fee freelancer bervariasi 0-15% per kontrak dan terlihat sebelum proposal dikirim.</li><li>Badge hilang kalau menerima/mengarahkan pembayaran di luar Upwork atau sering berkomunikasi di luar Upwork sebelum kontrak.</li></ul><h3>Metode SEO profil</h3><ul><li>Judul profil maksimal 70 karakter.</li><li>Overview maksimal 5000 karakter; sekitar 200 karakter pertama yang terbaca di hasil pencarian.</li><li>Skill: sampai 15, urut dari terpenting.</li><li>Project Catalog: judul &quot;You will get...&quot; maksimal 75 karakter, deskripsi 120-1200 karakter, 5 tag.</li><li>Proposal: 2 kalimat pertama menyebut kebutuhan spesifik client.</li></ul></div></section>
+</main>
+
+<script>
+{
+const C={
+key:'upwork',platform:'Upwork',name:'Upwork Seller Kit',
+profile:'Arkhan Studio: studio ilustrasi buku anak (children\'s book illustration) dari Indonesia, dua gaya: cartoon style dan whimsical style. Target client global, berbahasa Inggris.',
+shots:[
+{id:'01',title:'Profil',status:'Wajib',where:'Profile (bagian atas: badge, JSS, total earnings, jobs, hours)',fields:[
+ {k:'badge',l:'Badge',opts:['Tidak ada','Rising Talent','Top Rated','Top Rated Plus','Expert-Vetted']},{k:'jss',l:'Job Success Score (%)',t:'num'},{k:'earn',l:'Total earnings ($)',t:'num'},{k:'jobs',l:'Total jobs',t:'num'},{k:'rate',l:'Hourly rate ($)',t:'num'},{k:'comp',l:'Kelengkapan profil (%)',t:'num'}]},
+{id:'02',title:'Statistik proposal',status:'Wajib',where:'Find work > Proposals / My stats, rentang 30 atau 90 hari',hint:'Bagian jumlah proposal terkirim, dilihat, interview, dan hired.',fields:[
+ {k:'sent',l:'Proposals sent',t:'num'},{k:'viewed',l:'Viewed by client',t:'num'},{k:'interv',l:'Interviewed / replied',t:'num'},{k:'hired',l:'Hired',t:'num'},{k:'period',l:'Rentang (hari)',t:'num'}]},
+{id:'03',title:'Earnings overview',status:'Wajib',where:'Reports > Overview / Earnings',fields:[
+ {k:'month',l:'Earnings bulan ini ($)',t:'num'},{k:'prev',l:'Earnings bulan lalu ($)',t:'num'},{k:'inprog',l:'Work in progress ($)',t:'num'},{k:'review',l:'In review ($)',t:'num'},{k:'pending',l:'Pending ($)',t:'num'},{k:'avail',l:'Available ($)',t:'num'}]},
+{id:'04',title:'Kontrak aktif (sampel)',status:'Wajib',where:'My jobs > All contracts (aktif)',kind:'rows',read:'due: sisa hari sampai deadline milestone; negatif kalau sudah lewat. type: Fixed atau Hourly.',cols:[
+ {k:'client',l:'Client'},{k:'type',l:'Fixed/Hourly'},{k:'due',l:'Sisa hari',t:'num'},{k:'st',l:'Status'}]},
+{id:'05',title:'Project Catalog',status:'Opsional',where:'Project Catalog > dashboard project',kind:'rows',cols:[
+ {k:'t',l:'Judul project'},{k:'imp',l:'Impressions',t:'num'},{k:'clk',l:'Views/clicks',t:'num'},{k:'ord',l:'Orders',t:'num'}]}
+],
+manual:[
+{id:'06',title:'Connects & kurs',status:'Isi manual',where:'Connects history dan kurs',fields:[
+ {k:'bal',l:'Saldo Connects',t:'num'},{k:'spent',l:'Connects terpakai bulan ini',t:'num'},{k:'plus',l:'Freelancer Plus?',opts:['Tidak','Ya']},{k:'kurs',l:'Kurs 1 USD (Rp)',t:'num'},{k:'warn',l:'Ada peringatan / akun ditahan?',opts:['Tidak','Ya']}]}
+],
+seoRule:'Kandidat: project catalog dengan impressions rendah (ganti judul dan tag), dilihat tapi 0 order (perbaiki deskripsi dan harga), atau proposal yang jarang dibuka (ganti 2 kalimat pembuka proposal dan judul profil).',
+evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[],seo=[],cal=[];
+ const p=f('01'),pr=f('02'),e=f('03'),c=f('06');
+ const ct=r('04');if(ct.length){const late=ct.filter(o=>n(o.due)!==null&&n(o.due)<0),soon=ct.filter(o=>n(o.due)!==null&&n(o.due)>=0&&n(o.due)<=2);
+  C.push({a:'Kesehatan kontrak',o:1,s:late.length?'Bahaya':soon.length?'Waspada':'Baik',h:`Sampel ${ct.length} kontrak: ${late.length} lewat deadline, ${soon.length} deadline ≤ 2 hari`,b:[...late.map(o=>`${o.client||'Kontrak'}: lewat deadline. Kirim update dan tanggal baru hari ini lewat pesan Upwork.`),...soon.map(o=>`${o.client||'Kontrak'}: deadline dekat. Submit milestone tepat waktu.`),'Feedback buruk atau kontrak berakhir tanpa hasil menurunkan JSS. JSS dihitung ulang setiap hari.']})}
+ else C.push({a:'Kesehatan kontrak',o:1,s:'Data belum ada',h:'Data belum ada',b:['Unggah screenshot 04 Kontrak aktif.']});
+ const j=n(p.jss);
+ if(j!==null){C.push({a:'Job Success Score',o:2,s:j<80?'Bahaya':j<90?'Waspada':'Baik',h:`JSS ${j}%${p.badge&&p.badge!=='Tidak ada'?', badge '+p.badge:''}`,b:[j>=90?'Di atas 90%: memenuhi syarat JSS untuk Top Rated.':'Top Rated butuh JSS minimal 90%.','Untuk menaikkan: selesaikan kontrak kecil dengan baik, minta client menutup kontrak dengan feedback setelah puas, hindari kontrak menggantung lama tanpa aktivitas.','Badge hilang kalau menerima/mengarahkan pembayaran di luar Upwork atau sering berkomunikasi di luar Upwork sebelum kontrak.']})}
+ else if(p.badge==='Rising Talent')C.push({a:'Job Success Score',o:2,s:'Baik',h:'Rising Talent, belum ada JSS',b:['JSS biasanya muncul setelah beberapa kontrak selesai. Jaga setiap kontrak awal.']});
+ else C.push({a:'Job Success Score',o:2,s:'Data belum ada',h:'Data belum ada',b:['Unggah screenshot 01 Profil.']});
+ const cp=n(p.comp);if(cp!==null)C.push({a:'Kelengkapan profil',o:5,s:cp<100?'Waspada':'Baik',h:`Profil ${cp}% lengkap`,b:[cp<100?'Lengkapi semua bagian: foto, judul, overview, portfolio, skill, rate.':'Profil lengkap.','Isi portfolio dengan 6-10 halaman buku terbaik, pisahkan cartoon dan whimsical.']});
+ const sent=n(pr.sent),vw=n(pr.viewed),iv=n(pr.interv),hd=n(pr.hired);
+ if(sent){const vr=vw!==null?vw/sent*100:null,hr=hd!==null?hd/sent*100:null;let s='Baik';const bl=[];
+  if(vr!==null){bl.push(`View rate ${vr.toFixed(0)}% (${vw}/${sent}).`);if(vr<10)s='Bahaya';else if(vr<25)s='Waspada'}
+  if(iv!==null)bl.push(`Dibalas/interview ${(iv/sent*100).toFixed(0)}%.`);
+  if(hr!==null){bl.push(`Hire rate ${hr.toFixed(1)}% (${hd}/${sent}).`);if(hr<3&&s==='Baik')s='Waspada'}
+  const sp=n(c.spent);if(sp&&hd)bl.push(`Biaya Connects per client: ${(sp/hd).toFixed(0)} Connects ≈ $${(sp*0.15/hd).toFixed(2)}.`);else if(sp&&!hd)bl.push(`${sp} Connects (≈ $${(sp*0.15).toFixed(2)}) terpakai tanpa hire.`);
+  bl.push(vr!==null&&vr<25?'Proposal jarang dibuka: kirim lebih cepat (dalam 1 jam setelah job muncul), pilih job dengan budget dan riwayat client jelas, dan perkuat 2 kalimat pertama.':'Lanjutkan, fokus ke job yang cocok dengan buku anak.');
+  if(vr!==null&&vr<25)seo.push({t:'Pembuka proposal',why:`View rate ${vr.toFixed(0)}%. Buat ulang 2 kalimat pertama proposal agar langsung menyebut kebutuhan client.`});
+  C.push({a:'Proposal & Connects',o:3,cs:true,s,h:vr!==null?`View rate ${vr.toFixed(0)}%, hire ${hr!==null?hr.toFixed(1):'-'}%`:`${sent} proposal`,b:bl.concat(['Patokan studi kasus: view rate di bawah 25% waspada, di bawah 10% bahaya; hire rate di bawah 3% waspada.'])})}
+ else C.push({a:'Proposal & Connects',o:3,s:'Data belum ada',h:'Data belum ada',b:['Unggah screenshot 02 Statistik proposal.']});
+ const bal=n(c.bal);if(bal!==null&&bal<30)C.push({a:'Saldo Connects',o:6,cs:true,s:bal<12?'Bahaya':'Waspada',h:`Sisa ${bal} Connects`,b:['Satu proposal biasanya butuh beberapa sampai belasan Connects. Saldo tipis berarti hanya sedikit proposal bisa dikirim.','Jangan beli Connects untuk job yang tidak cocok. Undangan (invite) client tidak memakai Connects.']});
+ const m=n(e.month),pv=n(e.prev),k=n(c.kurs)||18389;
+ if(m!==null&&pv){const ch=(m-pv)/pv*100;const pipe=(n(e.inprog)||0)+(n(e.review)||0)+(n(e.pending)||0);
+  C.push({a:'Earnings',o:4,s:ch<-30?'Bahaya':ch<-10?'Waspada':'Baik',h:`${ch>=0?'Naik':'Turun'} ${Math.abs(ch).toFixed(0)}% dari bulan lalu`,b:[`Bulan ini $${m} vs $${pv}.`,`Dalam proses (in progress + review + pending): $${pipe} ≈ Rp${Math.round(pipe*k).toLocaleString('id-ID')}.`,`Available $${n(e.avail)??0} ≈ Rp${Math.round((n(e.avail)||0)*k).toLocaleString('id-ID')}.`,'Fee freelancer Upwork bervariasi per kontrak dan terlihat sebelum proposal dikirim. Masukkan ke harga.']})}
+ if(c.warn==='Ya')C.push({a:'Status akun',o:0,s:'Bahaya',h:'Ada peringatan atau dana ditahan',b:['Baca notifikasi Upwork, lengkapi verifikasi identitas jika diminta, hubungi Support lewat Help Center.']});
+ const pc=r('05');pc.forEach(g=>{const im=n(g.imp)||0,ck=n(g.clk)||0,od=n(g.ord)||0;if(im<50)seo.push({t:g.t||'Project',why:`Impressions ${im}: hampir tidak muncul. Ganti judul (awali kebutuhan client) dan 5 tag.`});else if(ck>=15&&!od)seo.push({t:g.t||'Project',why:`${ck} views tanpa order: perbaiki deskripsi, tier harga, dan gambar pertama.`})});
+ if(pc.length)C.push({a:'Project Catalog',o:7,cs:true,s:seo.filter(s=>s.t!=='Pembuka proposal').length?'Waspada':'Baik',h:`${pc.length} project dicek`,b:pc.map(g=>`${(g.t||'').slice(0,45)}: ${n(g.imp)||0} impressions, ${n(g.clk)||0} views, ${n(g.ord)||0} order.`)});
+ if(seo.length){cal.push({d:x.addDays(0),t:'Perbaiki satu item teratas di Perbaikan SEO.'});cal.push({d:x.addDays(7),t:'Cek view rate proposal dan impressions project yang diperbaiki.'})}
+ cal.push({d:x.addDays(1),t:'Kirim 3-5 proposal ke job buku anak yang baru muncul, dalam 1 jam setelah dipost.'});
+ cal.push({d:x.addDays(14),t:'Isi ulang screenshot dan jalankan evaluasi lagi.'});
+ return {note:'Urutan: kontrak berjalan dan JSS dulu, lalu efektivitas proposal dan Connects, earnings, baru SEO profil dan Project Catalog.',cards:C,seo,cal}},
+seo:{opts:['Judul profil','Overview profil','Skill','Proposal','Project Catalog','Portfolio'],sys:`Kamu konsultan profil Upwork untuk studio ilustrasi. Hasil dalam bahasa Inggris, penjelasan singkat dalam bahasa Indonesia.
+ATURAN UPWORK:
+- Judul profil (professional title): maksimal 70 karakter. Sebut peran + spesialisasi + jenis client (misal penulis self-publish, penerbit).
+- Overview: maksimal 5000 karakter, target 1500-2500. Sekitar 200 karakter pertama tampil sebelum "more": langsung sebut masalah client dan hasil yang didapat. Lanjut: layanan, proses, bukti (jangan mengarang angka atau testimoni), ajakan.
+- Skill: pilih sampai 15 skill paling relevan, urut dari yang terpenting.
+- Proposal: 600-1000 karakter, 2 kalimat pertama menyebut kebutuhan spesifik client dari job post, lalu pendekatan, contoh portfolio relevan, 1-2 pertanyaan, ajakan. Jangan template umum.
+- Project Catalog: judul diawali "You will get" maksimal 75 karakter, deskripsi 120-1200 karakter, 5 tag, 3 tier (Starter, Standard, Advanced) dengan isi, revisi, waktu.
+- Portfolio: judul maks 50 karakter, deskripsi singkat masalah-proses-hasil.
+- Dilarang: kontak atau link pembayaran di luar Upwork, klaim palsu, nama karakter berhak cipta.
+FORMAT: per bagian beri heading, hasil, lalu tabel cek aturan (aturan | hasil | jumlah karakter). Hitung karakter dengan teliti. Untuk judul beri 3 alternatif. Kalau input berisi job post, jadikan dasar proposal.`},
+cs:{sys:`Kamu CS untuk studio ilustrasi buku anak di Upwork. Balasan untuk client dalam bahasa Inggris yang hangat dan profesional; analisis dalam bahasa Indonesia.
+ATURAN UPWORK: semua komunikasi sebelum kontrak dan semua pembayaran lewat Upwork; jangan memberi email, WhatsApp, atau link pembayaran luar; jangan mulai kerja tanpa kontrak atau milestone yang sudah didanai (funded); jangan meminta review tertentu.
+FORMAT:
+1. Analisis client: gaya bahasa, kebutuhan sebenarnya, budget, risiko (sample gratis, scope melebar, ajakan keluar Upwork, milestone belum funded).
+2. Strategi A dan Strategi B (beri nama), masing-masing maksimal 3 bubble chat.
+3. Cabang jika-maka (3-4 cabang).
+4. Saran struktur kontrak: fixed dengan milestone (misal sketsa, warna, final) atau hourly.
+5. Peluang upselling yang wajar.
+6. Cek aturan Upwork: tabel aturan | aman/tidak.
+Data yang belum diketahui tulis [[ISI: ...]].`}
+}
+;
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>{if(v===null||v===undefined||v==='')return null;const x=parseFloat(String(v).replace(/[^0-9.\-]/g,''));return isNaN(x)?null:x};
+const LK='kit-'+C.key;
+let S={f:{},r:{},prof:C.profile,ts:0};
+let db=null,sample=null,hist=[];
+try{const x=JSON.parse(localStorage.getItem(LK)||'null');if(x)S=Object.assign(S,x)}catch(e){}
+const all=[...C.shots,...C.manual];
+const ctx={num,S};
+
+function setNote(t){$('#savenote').textContent=t}
+let saveT;
+function save(){S.ts=Date.now();try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}
+ clearTimeout(saveT);saveT=setTimeout(async()=>{if(!db)return;try{await db.doc('kit/state').set(JSON.parse(JSON.stringify(S)));setNote('Tersimpan online, bisa dibuka dari perangkat lain.')}catch(e){setNote('Belum tersimpan online. Data tetap ada di perangkat ini.')}},900)}
+
+function filled(s){if(s.kind==='rows')return (S.r[s.id]||[]).length>0;const f=S.f[s.id]||{};return s.fields.some(x=>f[x.k]!==undefined&&f[x.k]!==null&&f[x.k]!=='')}
+
+function fieldsHTML(s){const f=S.f[s.id]||{};return '<div class="fl">'+s.fields.map(x=>`<label for="i-${s.id}-${x.k}">${esc(x.l)}</label>`+(x.opts?`<select id="i-${s.id}-${x.k}" data-s="${s.id}" data-k="${x.k}"><option value=""></option>${x.opts.map(o=>`<option${f[x.k]===o?' selected':''}>${esc(o)}</option>`).join('')}</select>`:`<input id="i-${s.id}-${x.k}" data-s="${s.id}" data-k="${x.k}" value="${esc(f[x.k]??'')}" inputmode="${x.t==='num'?'decimal':'text'}">`)).join('')+'</div>'}
+function rowsHTML(s){const r=S.r[s.id]||[];return `<div class="rows"><table><thead><tr>${s.cols.map(c=>`<th>${esc(c.l)}</th>`).join('')}<th></th></tr></thead><tbody>${r.map((row,i)=>`<tr>${s.cols.map(c=>`<td><input data-s="${s.id}" data-i="${i}" data-k="${c.k}" value="${esc(row[c.k]??'')}" aria-label="${esc(c.l)}"></td>`).join('')}<td><button class="btn ghost small" data-del="${s.id}" data-i="${i}" aria-label="Hapus baris">×</button></td></tr>`).join('')}</tbody></table></div><button class="btn ghost small" data-add="${s.id}" style="margin-top:8px">+ Baris</button>`}
+
+function cardHTML(s,manual){const st=s.status==='Wajib'?'bd':(s.status==='Opsional'?'':'wr');
+ const body=s.kind==='rows'?rowsHTML(s):fieldsHTML(s);
+ const read=filled(s)||manual;
+ return `<div class="card" id="c-${s.id}"><div class="top"><span class="mute small">${s.id}</span><span class="pill ${st}">${esc(s.status)}</span></div><h3>${esc(s.title)}</h3><div class="mute small">${esc(s.where)}</div>${s.hint?`<div class="small" style="margin-top:6px">${esc(s.hint)}</div>`:''}
+ ${manual?'':`<div class="drop" tabindex="0" role="button" data-up="${s.id}">⤒ <b>Unggah screenshot</b><div class="mute small" id="st-${s.id}">${sample?'':'Membaca gambar butuh izin Claude. Kalau tidak muncul, isi manual di bawah.'}</div></div><input type="file" accept="image/*" hidden id="f-${s.id}">`}
+ <div class="${read&&!manual?'read':''}" style="${manual?'':'margin-top:12px'}">${read&&!manual?'<b>Terbaca. Cek angkanya:</b>':manual?'':'<span class="mute small">Atau isi langsung:</span>'}${body}</div></div>`}
+
+function renderReview(){$('#shots').innerHTML=C.shots.map(s=>cardHTML(s,false)).join('');$('#manual').innerHTML=C.manual.map(s=>cardHTML(s,true)).join('');progress()}
+function progress(){const w=all.filter(s=>s.status==='Wajib');const d=w.filter(filled);$('#prog').textContent=d.length+' dari '+w.length;$('#progbar').style.width=(w.length?d.length/w.length*100:0)+'%';
+ const m=w.filter(s=>!filled(s));$('#missing').textContent=m.length?'Belum ada: '+m.map(s=>s.id+' '+s.title).join(', ')+'. Evaluasi tetap bisa dimulai.':'Data wajib lengkap.'}
+
+document.addEventListener('input',e=>{const t=e.target;if(!t.dataset||!t.dataset.s)return;const s=t.dataset.s,k=t.dataset.k;
+ if(t.dataset.i!==undefined){(S.r[s]=S.r[s]||[])[+t.dataset.i][k]=t.value}else{(S.f[s]=S.f[s]||{})[k]=t.value}save();progress()});
+document.addEventListener('change',e=>{const t=e.target;if(t.tagName==='SELECT'&&t.dataset.s){(S.f[t.dataset.s]=S.f[t.dataset.s]||{})[t.dataset.k]=t.value;save();progress()}
+ if(t.type==='file'&&t.files[0])readShot(t.id.slice(2),t.files[0])});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-up],[data-add],[data-del]');if(!t)return;
+ if(t.dataset.up)$('#f-'+t.dataset.up).click();
+ if(t.dataset.add){(S.r[t.dataset.add]=S.r[t.dataset.add]||[]).push({});save();renderReview()}
+ if(t.dataset.del){S.r[t.dataset.del].splice(+t.dataset.i,1);save();renderReview()}});
+document.addEventListener('keydown',e=>{const t=e.target;if(t.dataset&&t.dataset.up&&(e.key==='Enter'||e.key===' ')){e.preventDefault();t.click()}});
+document.addEventListener('dragover',e=>{const t=e.target.closest('[data-up]');if(t){e.preventDefault();t.classList.add('over')}});
+document.addEventListener('dragleave',e=>{const t=e.target.closest('[data-up]');if(t)t.classList.remove('over')});
+document.addEventListener('drop',e=>{const t=e.target.closest('[data-up]');if(!t)return;e.preventDefault();t.classList.remove('over');const f=e.dataTransfer.files[0];if(f)readShot(t.dataset.up,f)});
+
+async function shrink(file){try{const b=await createImageBitmap(file);const sc=Math.min(1,1800/Math.max(b.width,b.height));const c=document.createElement('canvas');c.width=Math.round(b.width*sc);c.height=Math.round(b.height*sc);c.getContext('2d').drawImage(b,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,'image/jpeg',.88))}catch(e){return file}}
+function parseJSON(t){const m=String(t).match(/\{[\s\S]*\}/);if(!m)return null;try{return JSON.parse(m[0])}catch(e){return null}}
+
+async function readShot(id,file){const s=all.find(x=>x.id===id);const st=$('#st-'+id);
+ if(!sample){st.textContent='Fitur baca gambar belum aktif di tampilan ini. Isi angkanya manual.';return}
+ st.textContent='Claude sedang membaca…';
+ const want=s.kind==='rows'?`{"rows":[{${s.cols.map(c=>`"${c.k}":${c.t==='num'?'number':'"text"'}`).join(',')}}]}  (satu objek per baris yang terlihat; ${s.cols.map(c=>c.k+' = '+c.l).join('; ')})`:`{"fields":{${s.fields.map(x=>`"${x.k}":${x.t==='num'?'number':'"text"'}`).join(',')}}}  (${s.fields.map(x=>x.k+' = '+x.l).join('; ')})`;
+ const prompt=`Kamu membaca screenshot dari ${C.platform}: "${s.title}" (${s.where}). Ambil angka persis seperti tertulis. Angka tanpa simbol mata uang, tanpa %, tanpa pemisah ribuan. Persen tulis angkanya saja (95% -> 95). Kalau tidak terlihat, isi null. ${s.read||''}\nBalas HANYA JSON dengan bentuk:\n${want}`;
+ try{const img=await shrink(file);const r=await sample(prompt,{images:[img],modelTier:'default'});const j=parseJSON(r.text);
+  if(!j){st.textContent='Gambar tidak terbaca. Coba screenshot yang lebih jelas, atau isi manual.';return}
+  if(s.kind==='rows'){S.r[id]=(j.rows||[]).map(o=>{const x={};s.cols.forEach(c=>x[c.k]=o[c.k]??'');return x})}else{const f=S.f[id]=S.f[id]||{};s.fields.forEach(x=>{if(j.fields&&j.fields[x.k]!==undefined&&j.fields[x.k]!==null)f[x.k]=String(j.fields[x.k])})}
+  save();renderReview()}catch(e){st.textContent=e&&e.code==='rate_limited'?'Terlalu banyak permintaan. Tunggu sebentar lalu coba lagi.':e&&e.code==='not_granted'?'Izin memakai Claude belum disetujui. Isi manual dulu.':'Gagal membaca. Isi manual atau coba lagi.'}}
+
+const CL={'Baik':'ok','Waspada':'wr','Bahaya':'bd','Data belum ada':''};
+function fmtDate(d){return d.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'})}
+function addDays(n){const d=new Date();d.setDate(d.getDate()+n);return fmtDate(d)}
+function renderReport(){let R;try{R=C.evaluate(ctx)}catch(e){R={status:'Data belum cukup',note:'',cards:[],seo:[],cal:[]}}
+ const rank={'Bahaya':0,'Waspada':1,'Baik':2,'Data belum ada':3};
+ const cards=R.cards.slice().sort((a,b)=>(rank[a.s]-rank[b.s])||((a.o||9)-(b.o||9)));
+ const top=cards.filter(c=>c.s==='Bahaya'||c.s==='Waspada').slice(0,3);
+ const nb=cards.filter(c=>c.s==='Bahaya').length,nw=cards.filter(c=>c.s==='Waspada').length,nd=cards.filter(c=>c.s!=='Data belum ada').length;
+ const status=nd<2?'Data belum cukup':nb>=2?'Ada masalah serius':nb||nw?'Perlu perhatian':'Akun sehat';
+ $('#sum').innerHTML=`<div class="small">Laporan evaluasi, ${fmtDate(new Date())}</div><h1>${status}</h1><p>${esc(R.note||'')}</p>${top.length?'<ol>'+top.map(c=>`<li><b>${esc(c.a)}:</b> ${esc(c.h)}</li>`).join('')+'</ol>':''}`;
+ $('#areas').innerHTML=cards.map(c=>`<div class="card area"><div class="top"><b>${esc(c.a)}</b><span class="pill ${CL[c.s]||''}">${esc(c.s)}</span></div><div class="hl">${esc(c.h)}</div><ul>${(c.b||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${c.cs?'<div class="case">Data berdasarkan studi kasus, tidak ada di aturan '+esc(C.platform)+'.</div>':''}</div>`).join('');
+ $('#seofix').innerHTML=R.seo&&R.seo.length?`<div class="card"><p class="small mute">${esc(C.seoRule)}</p><div class="rows"><table><thead><tr><th>Item</th><th>Alasan</th><th></th></tr></thead><tbody>${R.seo.map((x,i)=>`<tr><td>${esc(x.t)}</td><td>${esc(x.why)}</td><td><button class="btn ghost small" data-fix="${i}">Perbaiki</button></td></tr>`).join('')}</tbody></table></div></div>`:`<div class="card mute">Belum ada kandidat. ${esc(C.seoRule)}</div>`;
+ window._fix=R.seo||[];
+ $('#cal').innerHTML=(R.cal||[]).map(x=>`<div><b>${esc(x.d)}</b><span>${esc(x.t)}</span></div>`).join('');
+ return {status,top:top.map(c=>c.a+': '+c.h)}}
+ctx.addDays=addDays;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-fix]');if(!t)return;const x=window._fix[+t.dataset.fix];$('#seoin').value='Judul sekarang: '+x.t+'\nMasalah: '+x.why;location.hash='seo'});
+
+$('#go').onclick=async()=>{const r=renderReport();const h={ts:Date.now(),status:r.status,top:r.top};hist.unshift(h);try{localStorage.setItem(LK+'-h',JSON.stringify(hist.slice(0,40)))}catch(e){}
+ if(db){try{await db.doc('riwayat/'+h.ts).set(h)}catch(e){}}location.hash='laporan'};
+try{hist=JSON.parse(localStorage.getItem(LK+'-h')||'[]')}catch(e){}
+function renderHist(){$('#hist').innerHTML=hist.length?hist.map(h=>`<div class="card"><div class="top"><b>${esc(fmtDate(new Date(h.ts)))}</b><span class="pill">${esc(h.status)}</span></div><ul class="small">${(h.top||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join(''):'<div class="card mute">Belum ada evaluasi.</div>'}
+
+// Claude runners
+function runner(pre,run,out,rev,send,copy,build,sys){let msgs=[],busy=false;
+ async function go(m){if(!sample){$(out).textContent='Fitur Claude belum aktif di tampilan ini. Buka halaman di Claude dan setujui izinnya.';return}
+  if(busy)return;busy=true;$(run).disabled=$(send).disabled=true;$(out).textContent='Claude sedang menulis…';
+  try{const r=await sample(m,{modelTier:'default',cache:false,onText:({text})=>{$(out).textContent=text}});$(out).textContent=r.text;msgs=m.concat([{role:'assistant',content:r.text}])}
+  catch(e){$(out).textContent=e&&e.code==='rate_limited'?'Terlalu banyak permintaan. Tunggu sebentar lalu coba lagi.':e&&e.code==='not_granted'?'Izin memakai Claude belum disetujui.':'Gagal. Coba lagi.'}
+  busy=false;$(run).disabled=$(send).disabled=false}
+ $(run).onclick=()=>{const u=build();if(!u)return;go([{role:'user',content:sys()+'\n\n'+u}])};
+ $(send).onclick=()=>{const v=$(rev).value.trim();if(!v||!msgs.length)return;$(rev).value='';go(msgs.concat([{role:'user',content:'Revisi: '+v}]))};
+ $(copy).onclick=async()=>{try{await navigator.clipboard.writeText($(out).textContent);$(copy).textContent='Tersalin'}catch(e){$(copy).textContent='Pilih teks lalu salin manual'}setTimeout(()=>$(copy).textContent='Salin',1600)}}
+$('#seoopt').innerHTML=C.seo.opts.map((o,i)=>`<label><input type="checkbox" value="${esc(o)}" ${i<3?'checked':''}> ${esc(o)}</label>`).join('');
+$('#prof').value=S.prof||'';$('#prof').addEventListener('input',()=>{S.prof=$('#prof').value;save()});
+runner(0,'#seorun','#seoout','#seorev','#seosend','#seocopy',()=>{const v=$('#seoin').value.trim();if(!v){$('#seoout').textContent='Isi dulu kotak tentang layanan.';return null}const o=[...document.querySelectorAll('#seoopt input:checked')].map(x=>x.value);return `PROFIL STUDIO:\n${S.prof}\n\nINPUT:\n${v}\n\nBUAT: ${o.join(', ')||C.seo.opts[0]}`},()=>C.seo.sys);
+runner(0,'#csrun','#csout','#csrev','#cssend','#cscopy',()=>{const v=$('#csin').value.trim();if(!v){$('#csout').textContent='Tempel dulu chat client.';return null}return `PROFIL STUDIO:\n${S.prof}\n\nCHAT CLIENT:\n${v}\n\nINFO TAMBAHAN:\n${$('#csinfo').value.trim()||'-'}`},()=>C.cs.sys);
+
+function route(){const h=(location.hash||'#review').slice(1);const v=['review','laporan','seo','csing','riwayat','metode'].includes(h)?h:'review';
+ document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));document.querySelectorAll('nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));
+ if(v==='laporan')renderReport();if(v==='riwayat')renderHist();window.scrollTo(0,0)}
+addEventListener('hashchange',route);renderReview();route();
+
+(async()=>{try{const s=await claude.use('sample');if(s){let ok=true;try{ok=!!(await s.limits()).images}catch(e){}sample=s;if(!ok){}renderReview()}}catch(e){}
+ try{const d=await claude.use('db');if(!d)return;db=d;let done=false;const tm=setTimeout(()=>{if(!done)setNote('Penyimpanan online lambat. Data tetap tersimpan di perangkat ini.')},10000);
+  const snap=await db.doc('kit/state').get();done=true;clearTimeout(tm);
+  if(snap.exists){const x=snap.data();if((x.ts||0)>(S.ts||0)){S=Object.assign({f:{},r:{},prof:C.profile},JSON.parse(JSON.stringify(x)));$('#prof').value=S.prof||'';renderReview();route()}}
+  setNote('Data tersimpan online: admin dengan akses Editor bisa membuka dan mengisi dari perangkat lain.');
+  const hs=await db.collection('riwayat').orderBy('ts','desc').limit(40).get();if(hs.docs.length){hist=hs.docs.map(d=>d.data());if(location.hash==='#riwayat')renderHist()}}catch(e){setNote('Data tersimpan di perangkat ini.')}})();
+}
+</script>
+</body>
+</html>
