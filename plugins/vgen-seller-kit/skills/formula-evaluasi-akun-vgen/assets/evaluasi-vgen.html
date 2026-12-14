@@ -142,7 +142,7 @@ nav a[aria-current]{color:var(--ink);border-color:var(--ink)}
 </section>
 
 <style>.met{max-width:760px}.met h3{margin:26px 0 8px;font-size:20px}.met li{margin:4px 0}</style>
-<section class="view" id="v-metode"><div class="met"><h2 style="font-size:30px;margin:26px 0 6px">Metode evaluasi VGen</h2><p class="mute">Kartu bertanda "studi kasus" memakai patokan dari pengalaman, bukan aturan resmi VGen.</p><h3>Prinsip</h3><ul><li>VGen adalah tempat commission karya buatan tangan. Commission berjalan dan request yang menunggu dicek dulu, lalu rating dan status Verified, baru service dan SEO.</li></ul><h3>7 langkah evaluasi</h3><ul><li>1. Work queue dan guaranteed delivery. (03)</li><li>2. Request yang belum dijawab. (04)</li><li>3. Rating, review, followers, status commission. (01)</li><li>4. Syarat Verified. (01, 02)</li><li>5. Earnings setelah fee. (02)</li><li>6. Kas dan refund/dispute. (06)</li><li>7. Service: Open/Closed dan order. (05)</li></ul><h3>Aturan penting</h3><ul><li>Fee VGen 5% per commission ditambah fee pembayaran (Stripe/PayPal); tanpa biaya bulanan.</li><li>Syarat ajukan Verified: 10 followers, $100 earnings 30 hari terakhir, 3 review dari client berbeda, rating 4.6+.</li><li>Setiap service wajib punya Terms of Service yang ikut menempel di setiap request.</li><li>VGen menolak generative AI yang tidak etis.</li></ul><h3>Metode SEO service</h3><ul><li>Judul spesifik: jenis karya + gaya + untuk siapa.</li><li>Gambar pertama paling menentukan: pakai karya terbaik yang paling sesuai niche.</li><li>Deskripsi jelas: file, ukuran, revisi, waktu, lisensi.</li><li>Commercial license sebagai add-on atau tier.</li></ul></div></section>
+<section class="view" id="v-metode"><div class="met"><h2 style="font-size:30px;margin:26px 0 6px">Metode evaluasi VGen</h2><p class="mute">Kartu bertanda "studi kasus" memakai patokan dari pengalaman, bukan aturan resmi VGen.</p><h3>Prinsip</h3><ul><li>VGen adalah tempat commission karya buatan tangan. Commission berjalan dan request yang menunggu dicek dulu, lalu rating dan status Verified, baru service dan SEO.</li></ul><h3>7 langkah evaluasi</h3><ul><li>1. Work queue dan guaranteed delivery. (03)</li><li>2. Request yang belum dijawab. (04)</li><li>3. Rating, review, followers, status commission. (01)</li><li>4. Syarat Verified. (01, 02)</li><li>5. Earnings setelah fee. (02)</li><li>6. Kas dan refund/dispute. (06)</li><li>7. Service: Open/Closed dan order. (05)</li></ul><h3>Aturan penting</h3><ul><li>Fee VGen 5% per commission ditambah fee pembayaran (Stripe/PayPal); tanpa biaya bulanan.</li><li>Syarat Verified: $100 earnings 30 hari terakhir, 3 review dari client berbeda, rating 4.6+, on-time delivery 80%+.</li><li>Setiap service wajib punya Terms of Service yang ikut menempel di setiap request.</li><li>VGen menolak generative AI yang tidak etis.</li></ul><h3>Metode SEO service</h3><ul><li>Nama service pendek (2-5 kata) berupa jenis commission, misalnya Chibi Icon atau VTuber Model - Full Rig. Bukan rangkaian keyword seperti judul Etsy.</li><li>Gambar pertama paling menentukan: pakai karya terbaik yang paling sesuai niche.</li><li>Deskripsi jelas: file, ukuran, revisi, waktu, lisensi.</li><li>Commercial license sebagai add-on atau tier.</li></ul></div></section>
 </main>
 
 <script>
@@ -154,7 +154,7 @@ shots:[
 {id:'01',title:'Profil artis',status:'Wajib',where:'Halaman profil VGen (bagian atas)',fields:[
  {k:'ver',l:'Verified?',opts:['Belum','Sudah']},{k:'foll',l:'Followers',t:'num'},{k:'rating',l:'Rating',t:'num'},{k:'rev',l:'Jumlah review',t:'num'},{k:'open',l:'Status commission',opts:['Open','Closed','Waitlist']}]},
 {id:'02',title:'Earnings / statistik',status:'Wajib',where:'Artist dashboard > Earnings / Stats, 30 hari terakhir',fields:[
- {k:'earn',l:'Earnings 30 hari ($)',t:'num'},{k:'prev',l:'Earnings 30 hari sebelumnya ($)',t:'num'},{k:'done',l:'Commission selesai',t:'num'},{k:'views',l:'Profile / service views',t:'num'}]},
+ {k:'earn',l:'Earnings 30 hari ($)',t:'num'},{k:'prev',l:'Earnings 30 hari sebelumnya ($)',t:'num'},{k:'done',l:'Commission selesai',t:'num'},{k:'views',l:'Profile / service views',t:'num'},{k:'ontime',l:'On-time delivery (%)',t:'num'}]},
 {id:'03',title:'Work queue',status:'Wajib',where:'Work Queue / Artist Workflow Board',kind:'rows',read:'due: sisa hari sampai guaranteed delivery date; negatif kalau sudah lewat.',cols:[
  {k:'client',l:'Client'},{k:'svc',l:'Service'},{k:'due',l:'Sisa hari',t:'num'},{k:'st',l:'Tahap'}]},
 {id:'04',title:'Request masuk',status:'Wajib',where:'Requests (commission request yang belum dijawab)',kind:'rows',read:'age: berapa hari request itu sudah menunggu.',cols:[
@@ -166,7 +166,7 @@ manual:[
 {id:'06',title:'Kas & kurs',status:'Isi manual',where:'Payout (Stripe/PayPal). Salin angkanya saja',fields:[
  {k:'bal',l:'Saldo belum dicairkan ($)',t:'num'},{k:'queue',l:'Nilai commission berjalan ($)',t:'num'},{k:'kurs',l:'Kurs 1 USD (Rp)',t:'num'},{k:'dispute',l:'Ada refund/dispute bulan ini?',opts:['Tidak','Ya']}]}
 ],
-seoRule:'Kandidat: service yang Closed, service tanpa order 30 hari, atau views tinggi tanpa request. Perbaiki gambar pertama, judul, dan deskripsi service; tambahkan contoh karya yang relevan.',
+seoRule:'Kandidat: service yang Closed, service tanpa order 30 hari, atau views tinggi tanpa request. Di VGen yang paling menentukan adalah contoh karya: perbaiki gambar pertama dan tambah contoh dulu, lalu nama service (pendek dan jelas), deskripsi, dan tag.',
 evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[],seo=[],cal=[];
  const p=f('01'),e=f('02'),k6=f('06');
  const q=r('03');if(q.length){const late=q.filter(o=>n(o.due)!==null&&n(o.due)<0),soon=q.filter(o=>n(o.due)!==null&&n(o.due)>=0&&n(o.due)<=3);
@@ -177,7 +177,7 @@ evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[],s
  if(p.ver||rt!==null||fo!==null){const bl=[];let s='Baik';
   if(p.ver==='Sudah')bl.push('Sudah Verified: dapat slot lebih banyak dan visibilitas lebih tinggi. Jaga praktik jual yang baik, verifikasi bisa dicabut.');
   else{bl.push('Syarat ajukan Verified:');
-   bl.push(`${fo!==null&&fo>=10?'✓':'✗'} 10 followers (sekarang ${fo??'?'})`);bl.push(`${ea!==null&&ea>=100?'✓':'✗'} $100 earnings 30 hari terakhir (sekarang $${ea??'?'})`);bl.push(`${rv!==null&&rv>=3?'✓':'✗'} 3 review dari client berbeda (sekarang ${rv??'?'})`);bl.push(`${rt!==null&&rt>=4.6?'✓':'✗'} rating 4.6+ (sekarang ${rt??'?'})`);s='Waspada'}
+   bl.push(`${ea!==null&&ea>=100?'✓':'✗'} $100 earnings 30 hari terakhir (sekarang $${ea??'?'})`);bl.push(`${rv!==null&&rv>=3?'✓':'✗'} 3 review dari client berbeda (sekarang ${rv??'?'})`);bl.push(`${rt!==null&&rt>=4.6?'✓':'✗'} rating 4.6+ (sekarang ${rt??'?'})`);const ot=n(e.ontime);bl.push(`${ot!==null&&ot>=80?'✓':'✗'} on-time delivery 80%+ (sekarang ${ot??'?'}%)`);s='Waspada'}
   if(rt!==null&&rt<4.6)s='Bahaya';
   if(p.open==='Closed'){s='Bahaya';bl.unshift('Commission berstatus Closed: client tidak bisa memesan. Buka lagi atau pakai Waitlist.')}
   C.push({a:'Profil & Verified',o:3,s,h:p.ver==='Sudah'?`Verified, rating ${rt??'-'}`:'Belum Verified',b:bl})}
@@ -196,7 +196,8 @@ evaluate(x){const n=x.num,S=x.S,f=id=>S.f[id]||{},r=id=>S.r[id]||[];const C=[],s
  return {note:'Urutan: commission berjalan dan request dulu, lalu rating dan Verified, earnings, kas, baru service dan SEO.',cards:C,seo,cal}},
 seo:{opts:['Judul service','Deskripsi service','Tag','Add-on & harga','Request form','Terms of Service'],sys:`Kamu konsultan toko VGen untuk studio ilustrasi. Hasil dalam bahasa Inggris, penjelasan singkat dalam bahasa Indonesia.
 PANDUAN VGEN:
-- Judul service: jelas dan spesifik (jenis karya + gaya + untuk siapa), maksimal sekitar 60 karakter agar tidak terpotong.
+- Nama service (gaya VGen, BUKAN gaya Etsy atau Fiverr): pendek, 2-5 kata, maksimal sekitar 40 karakter, berupa nama jenis commission yang langsung dipahami client. Contoh pola: "Chibi Icon", "VTuber Model - Full Rig", "YCH Winter Bust", "Anime PFP Headshot", "Picture Book Spread". DILARANG: rangkaian keyword dipisah "|" atau "-" berulang, frasa "I will", "for authors & publishers", kata promosi ("best", "high quality", "cheap"). Detail gaya, pemakaian, dan pembeli masuk ke deskripsi dan tag, bukan judul.
+- Client VGen memilih dari contoh karya (samples). Selalu beri saran gambar pertama/thumbnail dan 3-6 contoh karya yang perlu dipajang sesuai niche.
 - Deskripsi: apa yang didapat client, ukuran/resolusi/format file, jumlah revisi, perkiraan waktu, lisensi (personal vs commercial). Banyak pembeli butuh commercial use: tawarkan sebagai add-on atau tier.
 - Tag: 5-10 tag relevan dengan niche akun (jenis karya, gaya, pemakaian; misalnya vtuber model, chibi icon, ych, picture book).
 - Add-on & harga: rekomendasi harga USD dasar dan add-on (halaman tambahan, background, cover, commercial license, rush). Ingat VGen memotong 5% fee + fee pembayaran.
@@ -205,7 +206,7 @@ PANDUAN VGEN:
 - VGen menolak generative AI yang tidak etis: tegaskan karya dibuat tangan, jangan menyebut AI sebagai alat produksi.
 - Dilarang: memakai nama karakter/brand berhak cipta, klaim palsu, ajakan bayar di luar VGen.
 PENTING: ikuti PROFIL AKUN di input (niche, jenis karya, gaya, harga). Jangan mengganti niche akun dengan niche lain.
-FORMAT: per bagian beri heading, hasil, lalu tabel cek (aturan | hasil). Untuk judul beri 3 alternatif.`},
+FORMAT: per bagian beri heading, hasil, lalu tabel cek (aturan | hasil | jumlah karakter). Untuk nama service beri 3 alternatif bergaya VGen dan jelaskan singkat bedanya dengan gaya judul Etsy/Fiverr kalau input berupa judul panjang.`},
 cs:{sys:`Kamu CS untuk studio ilustrasi di VGen. Balasan untuk client dalam bahasa Inggris yang ramah; analisis dalam bahasa Indonesia.
 ATURAN: pembayaran lewat VGen (invoice/proposal VGen) agar client dan artis terlindungi; jangan meminta pembayaran langsung di luar VGen; patuhi ToS service; karya dibuat tangan tanpa generative AI.
 FORMAT:
